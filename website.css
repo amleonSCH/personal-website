@@ -1,0 +1,18 @@
+body {
+height: 100vh;
+background: linear-gradient(-45deg, #a51717, #f775b8, #20A1E4, #17D39D);
+background-size: 500% 100%;
+animation: gradient 20s ease infinite;
+}
+
+@keyframes gradient {
+0% {
+background-position: 0% 50%;
+}
+50% {
+background-position: 100% 50%;
+}
+100% {
+background-position: 0% 50%;
+}
+}
